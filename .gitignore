@@ -1,0 +1,12 @@
+build/
+out/
+*.log
+*.bit
+*.bin
+*.rom
+*.zip
+fix_*.py
+__pycache__/
+.vivado*
+vivado*.jou
+vivado*.log

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "yank.boogiewings",
+    "name": "Boogie Wings (DECO-16)",
+    "author": "rmonic79, yank",
+    "version": "1.0.0",
+    "release_date": "2026-12-04",
+    "license": "GPL-3.0-or-later",
+    "url": "https://github.com/yankaihero/gamebub-boogiewings"
+  },
+  "bitstreams": [
+    {
+      "target": "gamebub_rev4",
+      "filename": "BoogieWingsCore-gamebub_rev4.bit"
+    }
+  ],
+  "min_firmware": "1.1.0-beta4"
+}
